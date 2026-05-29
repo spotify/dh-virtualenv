@@ -187,7 +187,7 @@ def get_default_parser():
                       help=("Act on architecture dependent packages that "
                             "should be built for the build architecture. "
                             "This option is ignored"),
-                      action="store", type="string")
+                      action="store_true")
 
     parser.add_option('-i', '--indep', dest="indep",
                       help=("Act on all architecture independent packages. "
